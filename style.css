@@ -1,0 +1,71 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    position:relative;
+    margin-bottom: 10px;
+    height: 400px;
+}
+
+header img, 
+header h1{
+position: absolute;
+}
+
+header img{
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+}
+
+header h1{
+    z-index: 2;
+    width: 50%;
+    left: 25%;
+    margin: 85px auto;
+    background-color:rgb(93, 91, 91);
+    text-align: center;
+    padding: 5px;
+    font-size: 60px;
+    font-family:UnifrakturMaguntia;
+    color: whitesmoke;
+}
+
+nav {
+    position: fixed;
+    z-index: 3;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    background-color: yellow;
+    text-align: center;
+    padding: 20px;
+
+}
+nav a{
+    margin: 1px;
+    text-decoration: none;
+    font-size: 18px;
+    color: grey;
+
+}
+
+.aboutme{
+    margin: 40px auto;
+    width: 65%;
+
+}
+
+.purpose h2{
+    text-align: center;
+    font-family: "Asimovian", sans-serif;
+}
+
+.purpose p{
+    font-family: "Rampart One", sans-serif;
+}
+
+
+

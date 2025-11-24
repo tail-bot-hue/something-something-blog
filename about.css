@@ -1,0 +1,84 @@
+body {
+    padding: 0 5%
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 30px auto;
+}
+
+nav {
+    font-family: 'Segoe UI';
+    padding-top: 20px;
+}
+
+nav a {
+    text-transform: uppercase;
+    color: rgb(68,63,63);
+    margin:10px;
+    text-decoration: none;
+}
+
+.name {
+    font-family: 'Permanent Marker';
+    font-size: 40px;
+    width: 100px;
+
+}
+
+.subscribe {
+    background-color:darkgrey;
+    color: white;
+    text-transform: uppercase;
+    padding: 10px 15px;
+}
+
+.me {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+}  
+
+.intro{
+    width: 60%;
+}
+
+.image {
+    width: 40%;
+}
+
+img {
+    width:100%;
+    max-width:300px;
+}
+
+.intro h1 {
+  font-family:"shadows into light";
+    font-style: Italic; 
+    font-size: 22px;
+}
+.intro p {
+  font-family: 'schoolbell';
+  font-size: 22px;
+}
+.intro blockquote{
+  font-family: 'IBM Plex Mono';
+  font-size: 16px;
+  border-left: 5px solid grey;
+  background-color: rgb(225, 230, 235);
+  margin-left: 0px;
+  padding: 10px;
+  border-radius:0px;
+}
+footer {
+  font-family: 'Sepoe UI';
+  text-align: center;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+  padding: 40px;
+  margin-bottom: 30px;
+}
+  
